@@ -2,6 +2,10 @@
 layout: page
 title: Join the closed test
 game: Managed Football
+seo_title: "Join the Managed Football closed test on Google Play"
+description: "Play Managed Football, the football club management game for Android, before release. Joining the closed test on Google Play is free and takes about two minutes."
+image: /managedfootball/feature.jpg
+image_large: true
 ---
 Managed Football is in closed testing on Google Play, and we'd love your help. Testing is free, takes about two minutes to join, and works on any Android phone.
 

@@ -2,6 +2,10 @@
 layout: page
 title: Join the closed test
 game: Tumbler Cups
+seo_title: "Join the Tumbler Cups closed test on Google Play"
+description: "Play Tumbler Cups, the one-tap sorting puzzle for Android, before release. Joining the closed test on Google Play is free and takes about two minutes."
+image: /tumblercups/test/features.png
+image_large: true
 ---
 Tumbler Cups is in closed testing on Google Play, and we'd love your help. Testing is free, takes about two minutes to join, and works on any Android phone.
 

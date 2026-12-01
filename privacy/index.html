@@ -6,10 +6,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ d.company }} privacy</title>
-<link rel="stylesheet" href="/style.css">
+{%- capture privacy_title -%}{{ d.company }} privacy{%- endcapture -%}
+{%- capture privacy_description -%}The privacy policy for each {{ d.company }} game, and what this website records about a visit.{%- endcapture %}
+{% include head.html title=privacy_title description=privacy_description %}
 </head>
 <body>
 <main>

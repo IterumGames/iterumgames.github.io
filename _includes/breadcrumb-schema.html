@@ -1,0 +1,19 @@
+{%- comment -%}
+  The trail search engines show above a result ("iterum.games › Managed Football › ..."), for a page that sits
+  under a game: /managedfootball/test/ is Iterum Games › Managed Football › this page.
+{%- endcomment -%}
+{%- if page.game -%}
+{%- assign parts = page.url | split: '/' -%}
+{%- assign game_url = '/' | append: parts[1] | append: '/' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": {{ site.title | jsonify }}, "item": {{ '/' | absolute_url | jsonify }} },
+    { "@type": "ListItem", "position": 2, "name": {{ page.game | jsonify }}, "item": {{ game_url | absolute_url | jsonify }} },
+    { "@type": "ListItem", "position": 3, "name": {{ include.name | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }
+  ]
+}
+</script>
+{%- endif -%}

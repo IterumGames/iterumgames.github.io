@@ -1,5 +1,12 @@
 # Built by GitHub Pages (Jekyll). Files without front matter (CSS, images, app-ads.txt, JSON)
 # are copied as they are; pages with front matter are assembled from _layouts and _includes.
 title: Iterum Games
+# The site's address: canonical links, link previews and the sitemap are built from it.
+url: https://iterum.games
+# The site is served from the top of that address. Stated here so the links never depend on what the builder guesses.
+baseurl: ""
+# Search snippet and link-preview text and picture for a page that sets none of its own (_includes/head.html).
+description: Iterum Games makes small, fair mobile games for Android, with no forced ads and no paywalls.
+image: /managedfootball/feature.jpg
 exclude:
   - README.md

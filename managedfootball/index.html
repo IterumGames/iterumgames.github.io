@@ -1,19 +1,52 @@
 ---
-# Front matter only so the analytics include below is added.
+# What search engines and link previews read is here (see _includes/head.html and _includes/game-schema.html).
+# The screenshots list fills both the gallery on the page and the game's description for search engines.
+game: Managed Football
+seo_title: "Managed Football: football club management game for Android"
+description: "Managed Football is a football club management game for Android. Be the manager and the chief executive: pick the team, set the tactics, sign players, rebuild the ground and balance the books."
+image: /managedfootball/feature.jpg
+image_large: true
+image_alt: "Managed Football: manager and chief executive of your own club"
+package: com.iterumgames.managedfootball
+genre: [Sports, Simulation, Football management]
+screenshots:
+  - file: screenshots/title.jpg
+    alt: "Managed Football title screen"
+    caption: Manager and chief executive
+  - file: screenshots/squad.jpg
+    alt: "Managed Football squad screen with positions, ratings, fitness, form and morale"
+    caption: Know every player
+  - file: screenshots/lineup.jpg
+    alt: "Managed Football line-up screen with players placed on the pitch and the substitutes list"
+    caption: Pick the eleven, drag them into place
+  - file: screenshots/live-match.jpg
+    alt: "A live match in Managed Football: a goal on the animated pitch with the commentary"
+    caption: Every match, played out in front of you
+  - file: screenshots/stadium.jpg
+    alt: "A club's ground in Managed Football, seen from the air, with its capacity"
+    caption: Build the ground your fans deserve
+  - file: screenshots/sponsors.jpg
+    alt: "Managed Football sponsors screen with shirt and kit sponsors and a deal on offer"
+    caption: Sign the sponsors
+  - file: screenshots/transfers.jpg
+    alt: "Managed Football transfer screen with the window, budgets, deals, scouting and shortlist"
+    caption: Every deal negotiated
+  - file: screenshots/club-style.jpg
+    alt: "Managed Football club style screen with pitch patterns and a preview"
+    caption: Make the club your own
 ---
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Managed Football</title>
-<link rel="stylesheet" href="../style.css">
+{% include head.html %}
+{% include game-schema.html %}
 </head>
 <body>
 <main>
 <p class="crumb"><a href="../">Iterum Games</a></p>
+<img class="hero" src="feature.jpg" alt="{{ page.image_alt }}" width="1024" height="500">
 <div class="card">
-  <img src="icon.png" alt="Managed Football icon">
+  <img src="icon.png" alt="Managed Football icon" width="96" height="96">
   <div>
     <h1>Managed <span class="pink">Football</span></h1>
     <p>A football club management game for Android.</p>
@@ -22,7 +55,33 @@
 
 <div class="callout"><strong>Now in closed testing on Google Play.</strong> Want to play it early? <a href="test/">Join the closed test</a>: it takes two minutes, through our <a href="https://groups.google.com/g/managed-football-testing">testing group</a>.</div>
 
-<p>You are the manager and the chief executive of a club in an invented world, where every club, player and competition is made up. Pick the starting eleven, set the tactics, run training and work the transfer market, then watch the match play out on an animated pitch. Off the pitch, rebuild the ground stand by stand, add facilities, sign sponsors and keep the accounts healthy enough to satisfy the board. It plays offline in portrait, with no account needed.</p>
+<p>In Managed Football you are the manager and the chief executive of a club in an invented world, where every club, player and competition is made up. Pick the starting eleven, set the tactics, run training and work the transfer market, then watch the match play out on an animated pitch. Off the pitch, rebuild the ground stand by stand, add facilities, sign sponsors and keep the accounts healthy enough to satisfy the board. It plays offline in portrait, with no account needed.</p>
+
+<div class="shots">
+{%- for shot in page.screenshots %}
+  <figure>
+    <img src="{{ shot.file }}" alt="{{ shot.alt }}" width="540" height="960" loading="lazy">
+    <figcaption>{{ shot.caption }}</figcaption>
+  </figure>
+{%- endfor %}
+</div>
+
+<h2>What you do in Managed Football</h2>
+
+<h3>Match day</h3>
+<p>Set your formation and tactics, drag players into place, and watch the match unfold on an animated 2D pitch: build-up play, counter-attacks, corners and goals, with live commentary, statistics and player ratings. Make substitutions and tactical changes as it happens, follow only the key moments, or take an instant result.</p>
+
+<h3>Build a squad</h3>
+<p>Search the market, send scouts to find out what a player is really like, bid, haggle over fees and personal terms, and get the medical done before the window shuts. Loan players in and out, renew contracts before rivals come knocking, and promote the best of your youth academy.</p>
+
+<h3>Grow the club</h3>
+<p>Rebuild your ground stand by stand from a catalogue of designs drawn to scale, buy land around it for a gym, medical centre or club shop, look after the pitch and set ticket prices. Sell advertising boards, sign shirt and stand sponsors, let kiosks to vendors and stock the shop.</p>
+
+<h3>Answer to the board</h3>
+<p>Agree the season's objective with the chairman, keep the accounts healthy and the board's confidence up. Finish the season, read the review, and go again. If it goes badly, find a new job at another club.</p>
+
+<h3>Made for one hand</h3>
+<p>Portrait screens, one Continue button that runs the calendar until something needs you, autosave after every day, and a short guided tour for your first career.</p>
 
 <h2>How the game makes money</h2>
 <ul>
@@ -32,7 +91,27 @@
 </ul>
 
 <h2>Play with your own clubs</h2>
-<p>You can start a career from a database you write yourself. <a href="databases/">How to make and import a database</a>, with an example template to download.</p>
+<p>You can start a career from a database you write yourself: a league you made up, your Sunday league, or a world a friend built. <a href="databases/">How to make and import a database</a>, with an example template to download.</p>
+
+<h2>Questions and answers</h2>
+
+<h3>What is Managed Football?</h3>
+<p>Managed Football is a football club management game for Android phones, made by Iterum Games. You run one club as both its manager and its chief executive, so the team on the pitch and the money behind it are both your job.</p>
+
+<h3>Is Managed Football free?</h3>
+<p>Yes. It is free to play, with no forced ads and nothing pay-to-win. An ad plays only when you tap to watch one, and the optional purchases are cosmetic or simply support development.</p>
+
+<h3>Can I play offline?</h3>
+<p>Yes. A career plays offline and needs no account. Only the optional ads and purchases need a connection.</p>
+
+<h3>Does it have real clubs and players?</h3>
+<p>No. Every club, player, competition and ground in the game is invented. If you want different ones, you can <a href="databases/">write your own database</a> and start a career from it.</p>
+
+<h3>How do I get Managed Football?</h3>
+<p>The game is in closed testing on Google Play, so it does not appear in a Play Store search yet. <a href="test/">Join the closed test</a> to install it today. The test is not available in the UK or the European Economic Area.</p>
+
+<h3>Is it on iPhone?</h3>
+<p>Not at present. Managed Football is an Android game.</p>
 
 <p><a href="privacy/">Privacy policy</a> · Support: <a href="mailto:info@iterum.games">info@iterum.games</a></p>
 </main>

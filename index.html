@@ -1,13 +1,31 @@
 ---
-# Front matter only so the analytics include below is added.
+seo_title: "Iterum Games: small, fair mobile games for Android"
+description: "Iterum Games makes small, fair mobile games for Android: Managed Football, a football club management game, and Tumbler Cups, a one-tap sorting puzzle. No forced ads, no paywalls."
 ---
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Iterum Games</title>
-<link rel="stylesheet" href="style.css">
+{% include head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ '/' | absolute_url }}#organization",
+      "name": "Iterum Games",
+      "url": "{{ '/' | absolute_url }}",
+      "email": "info@iterum.games"
+    },
+    {
+      "@type": "WebSite",
+      "name": "Iterum Games",
+      "url": "{{ '/' | absolute_url }}",
+      "publisher": { "@id": "{{ '/' | absolute_url }}#organization" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <main>
@@ -15,7 +33,7 @@
 <p class="muted">Small, fair mobile games. No forced ads, no paywalls.</p>
 
 <a class="card" href="tumblercups/" style="text-decoration:none;color:inherit">
-  <img src="tumblercups/icon.png" alt="Tumbler Cups icon">
+  <img src="tumblercups/icon.png" alt="Tumbler Cups icon" width="96" height="96">
   <div>
     <h2>Tumbler Cups</h2>
     <p>Tap the pile, fill the cups, free the friend. A one-tap sorting puzzle for Android.</p>
@@ -23,7 +41,7 @@
 </a>
 
 <a class="card" href="managedfootball/" style="text-decoration:none;color:inherit">
-  <img src="managedfootball/icon.png" alt="Managed Football icon">
+  <img src="managedfootball/icon.png" alt="Managed Football icon" width="96" height="96">
   <div>
     <h2>Managed Football</h2>
     <p>Run an invented football club on and off the pitch: squad, tactics, ground and money. A club management game for Android.</p>

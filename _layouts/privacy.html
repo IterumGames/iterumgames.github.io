@@ -2,10 +2,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.game }} privacy policy</title>
-<link rel="stylesheet" href="/style.css">
+{%- capture privacy_title -%}{{ page.game }} privacy policy{%- endcapture -%}
+{%- capture privacy_description -%}What {{ page.game }}, the {{ page.genre }} for {{ page.platform }} by {{ d.company }}, keeps on your phone, what it sends and when, and how to have it deleted.{%- endcapture %}
+{% include head.html title=privacy_title description=privacy_description %}
+{% include breadcrumb-schema.html name="Privacy policy" %}
 </head>
 <body>
 <main>

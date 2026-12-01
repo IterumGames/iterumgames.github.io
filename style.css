@@ -17,6 +17,7 @@ main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
 h1 { font-size: 2rem; line-height: 1.2; margin: 0.2em 0; }
 h1 .pink, .pink { color: var(--pink); }
 h2 { font-size: 1.25rem; margin-top: 2em; color: var(--pink); }
+h3 { font-size: 1.05rem; margin: 1.4em 0 0.2em; }
 a { color: var(--mint); }
 .muted, .crumb { color: var(--muted); }
 .crumb { font-size: 0.9rem; }
@@ -35,3 +36,8 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 48px; }
 .callout { background: var(--card); border-left: 4px solid var(--pink); border-radius: 12px; padding: 14px 16px; margin: 20px 0; }
 .qr img { background: #fff; border-radius: 12px; padding: 8px; }
 img.features { width: 100%; height: auto; border-radius: 12px; }
+img.hero { display: block; width: 100%; height: auto; border-radius: 16px; margin-top: 12px; }
+.shots { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; margin: 20px 0; scroll-snap-type: x proximity; }
+.shots figure { flex: none; width: 200px; margin: 0; scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.shots figcaption { color: var(--muted); font-size: 0.85rem; line-height: 1.35; margin-top: 6px; }

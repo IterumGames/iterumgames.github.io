@@ -1,19 +1,25 @@
 ---
-# Front matter only so the analytics include below is added.
+# What search engines and link previews read is here (see _includes/head.html and _includes/game-schema.html).
+game: Tumbler Cups
+seo_title: "Tumbler Cups: one-tap sorting puzzle game for Android"
+description: "Tumbler Cups is a one-tap sorting puzzle for Android. Tap the pile, fill the cups by colour and free the creature trapped underneath. No lives, no timers, no forced ads."
+image: /tumblercups/test/features.png
+image_large: true
+image_alt: "Tumbler Cups features and screenshots"
+package: com.iterumgames.tumblercups
+genre: [Puzzle, Casual]
 ---
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tumbler Cups</title>
-<link rel="stylesheet" href="../style.css">
+{% include head.html %}
+{% include game-schema.html %}
 </head>
 <body>
 <main>
 <p class="crumb"><a href="../">Iterum Games</a></p>
 <div class="card">
-  <img src="icon.png" alt="Tumbler Cups icon">
+  <img src="icon.png" alt="Tumbler Cups icon" width="96" height="96">
   <div>
     <h1>Tumbler <span class="pink">Cups</span></h1>
     <p>A one-tap sorting puzzle for Android.</p>

@@ -2,6 +2,10 @@
 layout: page
 title: Make your own database
 game: Managed Football
+seo_title: "Make your own database for Managed Football: custom leagues, clubs and players"
+description: "Write your own league, clubs and players into a database file and start a Managed Football career from it. A step-by-step guide, the full file format and an example template to download."
+image: /managedfootball/feature.jpg
+image_large: true
 ---
 Managed Football comes with its own invented world. If you would rather play with other clubs and players — a league you made up, your Sunday league, a world a friend built — you can write them into a **database file** and start a career from it.
 

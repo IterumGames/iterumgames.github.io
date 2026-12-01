@@ -1,0 +1,30 @@
+{%- comment -%}
+  The <head> of every page. What search engines and link previews read comes from the page's front matter:
+    seo_title    the browser/search title (falls back to title, then the site title)
+    description  the search snippet and link-preview text (falls back to the site description)
+    image        the link-preview picture, a path from the site root (falls back to the site image)
+    image_large  true when that picture is wide enough to be shown as a large preview
+  A layout that works the title or description out for itself passes them in: include head.html title=... description=...
+{%- endcomment -%}
+{%- assign seo_title = include.title | default: page.seo_title | default: page.title | default: site.title -%}
+{%- assign seo_description = include.description | default: page.description | default: site.description -%}
+{%- assign seo_image = page.image | default: site.image -%}
+{%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seo_title | escape }}</title>
+<meta name="description" content="{{ seo_description | escape }}">
+<link rel="canonical" href="{{ canonical }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2B2D42">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ seo_title | escape }}">
+<meta property="og:description" content="{{ seo_description | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ seo_image | absolute_url }}">
+{%- if page.image_alt %}
+<meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+{%- endif %}
+<meta name="twitter:card" content="{% if page.image_large %}summary_large_image{% else %}summary{% endif %}">
+<link rel="stylesheet" href="/style.css">
