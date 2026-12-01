@@ -1,13 +1,33 @@
 ---
 # What search engines and link previews read is here (see _includes/head.html and _includes/game-schema.html).
+# The screenshots list fills both the gallery on the page and the game's description for search engines.
 game: Tumbler Cups
 seo_title: "Tumbler Cups: one-tap sorting puzzle game for Android"
 description: "Tumbler Cups is a one-tap sorting puzzle for Android. Tap the pile, fill the cups by colour and free the creature trapped underneath. No lives, no timers, no forced ads."
-image: /tumblercups/test/features.png
+image: /tumblercups/feature.jpg
 image_large: true
-image_alt: "Tumbler Cups features and screenshots"
+image_alt: "Tumbler Cups: tap the pile, free the friend"
 package: com.iterumgames.tumblercups
 genre: [Puzzle, Casual]
+screenshots:
+  - file: screenshots/level.jpg
+    alt: "A Tumbler Cups level: a pile of coloured shapes over a pink creature, with cups and a holding tray above"
+    caption: Tap the pile, fill the cups
+  - file: screenshots/hard-level.jpg
+    alt: "A hard Tumbler Cups level with a tall pile, hidden pieces and two cups to fill"
+    caption: Levels grow from gentle to tricky
+  - file: screenshots/win.jpg
+    alt: "Tumbler Cups level complete screen: Rescued, with coins earned"
+    caption: Empty the pile to rescue the friend
+  - file: screenshots/daily-win.jpg
+    alt: "Tumbler Cups daily puzzle solved screen with a button to share the result"
+    caption: A new daily puzzle to solve and share
+  - file: screenshots/shop.jpg
+    alt: "Tumbler Cups shop: boosters bought with coins and cosmetic colour themes"
+    caption: Boosters and themes for coins you earn
+  - file: screenshots/how-we-make-money.jpg
+    alt: "Tumbler Cups How we make money screen explaining ads and purchases"
+    caption: Fair, and it says so in the game
 ---
 <!doctype html>
 <html lang="en">
@@ -18,6 +38,7 @@ genre: [Puzzle, Casual]
 <body>
 <main>
 <p class="crumb"><a href="../">Iterum Games</a></p>
+<img class="hero" src="feature.jpg" alt="{{ page.image_alt }}" width="1024" height="500">
 <div class="card">
   <img src="icon.png" alt="Tumbler Cups icon" width="96" height="96">
   <div>
@@ -28,7 +49,42 @@ genre: [Puzzle, Casual]
 
 <div class="callout"><strong>Now in closed testing on Google Play.</strong> Want to play it early? <a href="test/">Join the closed test</a>: it takes two minutes, through our <a href="https://groups.google.com/g/tumbler-cups-testing">testing group</a>.</div>
 
-<p>Tap the pieces at the top of a tumbling pile. Each one drops into a cup of its colour, or into a small holding tray. Fill a cup to clear it, and empty the pile to rescue the creature trapped underneath. Every level is checked to be winnable without help.</p>
+<p>In Tumbler Cups a pink little friend is stuck under a tumbling pile of shapes. Tap the pieces at the top of the pile: each one drops into a cup of its colour, or into a small holding tray. Fill a cup to clear it, and empty the pile to rescue the creature trapped underneath. Every level is checked to be winnable without help.</p>
+
+<div class="shots">
+{%- for shot in page.screenshots %}
+  <figure>
+    <img src="{{ shot.file }}" alt="{{ shot.alt }}" width="540" height="960" loading="lazy">
+    <figcaption>{{ shot.caption }}</figcaption>
+  </figure>
+{%- endfor %}
+</div>
+
+<h2>How to play Tumbler Cups</h2>
+<ul>
+  <li>Tap any piece that isn't covered.</li>
+  <li>It drops into a matching cup, or waits in your holding tray if there is no cup for its colour yet.</li>
+  <li>Three of a colour clears a cup.</li>
+  <li>Fill the tray and the level is lost, so look ahead and plan your taps.</li>
+  <li>Empty the pile to rescue the creature.</li>
+</ul>
+
+<h2>What's in the game</h2>
+
+<h3>One-tap puzzles with real physics</h3>
+<p>Play with one hand, anywhere. The pile shifts and tumbles as you take pieces from it, so every tap changes what you can reach next.</p>
+
+<h3>Levels that never run out</h3>
+<p>Levels grow from gentle to tricky, with a harder one every few levels and a breather after it. New kinds of piece arrive as you go, each with an easy introduction. Win with care to earn up to three stars.</p>
+
+<h3>Daily, weekly and endless</h3>
+<p>A new daily puzzle, the same for everyone, with a streak to keep and a result you can share. Later on, a weekly challenge and an endless run open up for when you want something harder.</p>
+
+<h3>Help when you're stuck</h3>
+<p>Undo, hints and an extra tray slot, bought with coins you earn by playing. They are never sold for real money, and retries are always free.</p>
+
+<h3>Easy on the eyes</h3>
+<p>Every colour also has its own shape, so the game is colour-blind friendly. Themes and creatures to collect change the look, never the puzzle.</p>
 
 <h2>How the game makes money</h2>
 <ul>
@@ -36,6 +92,26 @@ genre: [Puzzle, Casual]
   <li>An optional Supporter Pack and tips, which never make the game easier.</li>
   <li>No lives, no timers, no paywalls, no forced ads.</li>
 </ul>
+
+<h2>Questions and answers</h2>
+
+<h3>What is Tumbler Cups?</h3>
+<p>Tumbler Cups is a one-tap sorting puzzle game for Android phones, made by Iterum Games. You take pieces from a tumbling pile, sort them into cups by colour and free the creature underneath.</p>
+
+<h3>Is Tumbler Cups free?</h3>
+<p>Yes. It is free to play, with no forced ads, no lives and no timers. An ad plays only when you tap to watch one, and the optional purchases are cosmetic or simply support development.</p>
+
+<h3>Can I play offline?</h3>
+<p>Yes. The levels and the daily puzzle work offline. Only the optional ads and purchases need a connection.</p>
+
+<h3>Can every level be won?</h3>
+<p>Yes. Every level is proven winnable without boosters, ads or purchases before it reaches you.</p>
+
+<h3>How do I get Tumbler Cups?</h3>
+<p>The game is in closed testing on Google Play, so it does not appear in a Play Store search yet. <a href="test/">Join the closed test</a> to install it today. The test is not available in the UK or the European Economic Area.</p>
+
+<h3>Is it on iPhone?</h3>
+<p>Not at present. Tumbler Cups is an Android game.</p>
 
 <p><a href="privacy/">Privacy policy</a> · Support: <a href="mailto:info@iterum.games">info@iterum.games</a></p>
 </main>
